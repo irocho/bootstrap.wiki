@@ -2,7 +2,6 @@
 # Velaí vai a miña chuleta
 ***
 ```
-kdjhf kejrh akrjh lerjhg rg aljd
- ehrgljehr gtljeqhehj
- ñj ekrhg
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/js/bootstrap.min.js"></script>
+
 ```
